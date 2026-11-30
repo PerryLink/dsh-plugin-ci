@@ -1,0 +1,27 @@
+name: DSH plugin CI
+description: Manifest gate and cross-version matrix for a DeepSeek Harness plugin.
+inputs:
+  path:
+    description: Plugin directory.
+    required: false
+    default: .
+  versions:
+    description: Comma-separated DSH versions to test.
+    required: false
+    default: 0.2.2-rc.5,0.2.3-alpha.2
+  node-version:
+    description: Node.js version.
+    required: false
+    default: '24'
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: ${{ inputs.node-version }}
+    - name: Manifest gate
+      shell: bash
+      run: node "${{ github.action_path }}/bin/dsh-plugin-ci.mjs" check "${{ inputs.path }}"
+    - name: Cross-version matrix
+      shell: bash
+      run: node "${{ github.action_path }}/bin/dsh-plugin-ci.mjs" matrix "${{ inputs.path }}" --versions "${{ inputs.versions }}"
