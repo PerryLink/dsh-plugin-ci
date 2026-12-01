@@ -11,6 +11,8 @@ permissions:
 
 jobs:
   publish:
+    # `v1` is the GitHub Action major tag, not a package version.
+    if: contains(github.ref_name, '.')
     runs-on: ubuntu-latest
     permissions:
       contents: write
