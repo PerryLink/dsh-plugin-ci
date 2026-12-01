@@ -1,0 +1,64 @@
+{
+  "schema": "dsh-plugin-ci/compatibility/1",
+  "generatedAt": "2026-12-01T12:02:00.000Z",
+  "runtime": "Node 24.22.3",
+  "matrix": "npm pack -> isolated DSH_HOME -> dsh plugin add -> dsh --dump-config",
+  "plugins": [
+    {
+      "name": "dsh-install-audit",
+      "version": "0.1.0",
+      "engines": ">=0.2.2-0 <0.3.0",
+      "versions": {
+        "0.2.2-rc.5": "pass",
+        "0.2.3-alpha.3": "pass"
+      }
+    },
+    {
+      "name": "dsh-install-ledger",
+      "version": "0.1.0",
+      "engines": ">=0.2.2-0 <0.3.0",
+      "versions": {
+        "0.2.2-rc.5": "pass",
+        "0.2.3-alpha.3": "pass"
+      }
+    },
+    {
+      "name": "dsh-review-lenses",
+      "version": "0.1.0",
+      "engines": ">=0.2.3-0 <0.3.0",
+      "versions": {
+        "0.2.3-alpha.2": "pass",
+        "0.2.3-alpha.3": "pass"
+      }
+    },
+    {
+      "name": "dsh-decision-record",
+      "version": "0.1.0",
+      "engines": ">=0.2.2-0 <0.3.0",
+      "versions": {
+        "0.2.2-rc.5": "pass",
+        "0.2.3-alpha.3": "pass"
+      }
+    },
+    {
+      "name": "dsh-cite-verify",
+      "version": "0.2.4",
+      "engines": ">=0.2.1-0 <0.3.0",
+      "versions": {
+        "0.2.1-rc.5": "pass",
+        "0.2.2-rc.5": "pass",
+        "0.2.3-alpha.3": "pass"
+      }
+    }
+  ],
+  "totals": {
+    "plugins": 5,
+    "versionChecks": 11,
+    "pass": 11,
+    "fail": 0
+  },
+  "notes": [
+    "0.2.3-alpha.1 fails to boot before any plugin loads: @deepseek-ai/dsh-app-boot imports EntryValidationError, which the pinned @deepseek-ai/cordis-plugin-loader does not export. This is a host packaging bug, not a plugin incompatibility; the matrix uses 0.2.3-alpha.2/alpha.3 instead.",
+    "dsh-plugin-ci itself is developer tooling, not a DSH runtime plugin, so it is not in this matrix."
+  ]
+}

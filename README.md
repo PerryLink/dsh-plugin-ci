@@ -1,5 +1,8 @@
 # dsh-plugin-ci
 
+[![CI](https://github.com/PerryLink/dsh-plugin-ci/actions/workflows/ci.yml/badge.svg)](https://github.com/PerryLink/dsh-plugin-ci/actions/workflows/ci.yml)
+[![DSH compatibility](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/PerryLink/dsh-plugin-ci/main/compatibility/badge.json)](compatibility/README.md)
+
 Cross-version CI matrix and manifest gate for DeepSeek Harness plugins.
 
 DSH ships 40+ prereleases in three months, and a plugin that works on one
