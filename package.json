@@ -20,7 +20,8 @@
     "LICENSE"
   ],
   "engines": {
-    "node": ">=22.19.0"
+    "node": ">=22.19.0",
+    "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
   },
   "scripts": {
     "test": "node --test tests/*.test.mjs",
@@ -37,5 +38,9 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/PerryLink/dsh-plugin-ci.git"
+  },
+  "author": {
+    "name": "PerryLink",
+    "url": "https://github.com/PerryLink"
   }
 }
