@@ -8,7 +8,7 @@ inputs:
   versions:
     description: Comma-separated DSH versions to test.
     required: false
-    default: 0.2.2-rc.5,0.2.3-alpha.2
+    default: 0.2.2-rc.5,0.2.3-alpha.3
   node-version:
     description: Node.js version.
     required: false
@@ -25,3 +25,6 @@ runs:
     - name: Cross-version matrix
       shell: bash
       run: node "${{ github.action_path }}/bin/dsh-plugin-ci.mjs" matrix "${{ inputs.path }}" --versions "${{ inputs.versions }}"
+branding:
+  icon: package
+  color: blue
