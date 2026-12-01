@@ -6,6 +6,8 @@
 > **Status:** npm publication is pending. Use `npx github:PerryLink/dsh-plugin-ci ...`
 > or the GitHub Action (`PerryLink/dsh-plugin-ci@v1`).
 
+![dsh-plugin-ci check and matrix preview](docs/preview.svg)
+
 Cross-version CI matrix and manifest gate for DeepSeek Harness plugins.
 
 DSH ships 40+ prereleases in three months, and a plugin that works on one
