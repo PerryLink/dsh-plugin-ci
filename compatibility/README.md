@@ -11,7 +11,7 @@ A `pass` means the plugin installed and the profile composed.
 | `dsh-install-audit` | 0.1.1 | — | ✅ | — | ✅ |
 | `dsh-install-ledger` | 0.1.1 | — | ✅ | — | ✅ |
 | `dsh-review-lenses` | 0.1.1 | — | — | ✅ | ✅ |
-| `dsh-decision-record` | 0.1.0 | — | ✅ | — | ✅ |
+| `dsh-decision-record` | 0.1.1 | — | ✅ | — | ✅ |
 | `dsh-cite-verify` | 0.2.5 | ✅ | ✅ | — | ✅ |
 
 **Totals:** 5 plugins, 11 version checks, 11 pass, 0 fail.

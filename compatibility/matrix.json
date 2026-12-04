@@ -1,6 +1,6 @@
 {
   "schema": "dsh-plugin-ci/compatibility/1",
-  "generatedAt": "2026-12-04T14:00:00.000Z",
+  "generatedAt": "2026-12-04T14:15:00.000Z",
   "runtime": "Node 24.22.3",
   "matrix": "npm pack -> isolated DSH_HOME -> dsh plugin add -> dsh --dump-config",
   "plugins": [
@@ -33,7 +33,7 @@
     },
     {
       "name": "dsh-decision-record",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "engines": ">=0.2.2-0 <0.3.0",
       "versions": {
         "0.2.2-rc.5": "pass",
