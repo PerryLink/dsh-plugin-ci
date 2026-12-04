@@ -1,12 +1,12 @@
 {
   "schema": "dsh-plugin-ci/compatibility/1",
-  "generatedAt": "2026-12-01T12:02:00.000Z",
+  "generatedAt": "2026-12-04T14:00:00.000Z",
   "runtime": "Node 24.22.3",
   "matrix": "npm pack -> isolated DSH_HOME -> dsh plugin add -> dsh --dump-config",
   "plugins": [
     {
       "name": "dsh-install-audit",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "engines": ">=0.2.2-0 <0.3.0",
       "versions": {
         "0.2.2-rc.5": "pass",
@@ -15,7 +15,7 @@
     },
     {
       "name": "dsh-install-ledger",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "engines": ">=0.2.2-0 <0.3.0",
       "versions": {
         "0.2.2-rc.5": "pass",
@@ -24,7 +24,7 @@
     },
     {
       "name": "dsh-review-lenses",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "engines": ">=0.2.3-0 <0.3.0",
       "versions": {
         "0.2.3-alpha.2": "pass",
@@ -42,7 +42,7 @@
     },
     {
       "name": "dsh-cite-verify",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "engines": ">=0.2.1-0 <0.3.0",
       "versions": {
         "0.2.1-rc.5": "pass",
