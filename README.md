@@ -1,6 +1,6 @@
 # dsh-plugin-ci
 
-Last verified on DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
+Last verified on DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
 
 [![CI](https://github.com/PerryLink/dsh-plugin-ci/actions/workflows/ci.yml/badge.svg)](https://github.com/PerryLink/dsh-plugin-ci/actions/workflows/ci.yml)
 [![DSH compatibility](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/PerryLink/dsh-plugin-ci/main/compatibility/badge.json)](compatibility/README.md)
