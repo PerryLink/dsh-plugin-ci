@@ -8,7 +8,9 @@ Last verified on DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
 > **Status:** npm publication is pending. Use `npx github:PerryLink/dsh-plugin-ci ...`
 > or the GitHub Action (`PerryLink/dsh-plugin-ci@v1`).
 
-![dsh-plugin-ci check and matrix preview](https://raw.githubusercontent.com/PerryLink/dsh-plugin-ci/main/docs/preview.svg)
+![dsh-plugin-ci real tool-result card (DeepSeek Harness Web UI): the expanded bash call showing the genuine output of node bin/dsh-plugin-ci.mjs check — the bundle-contract result ok=true with rows=1 and findings=[]](https://raw.githubusercontent.com/PerryLink/dsh-plugin-ci/main/docs/assets/dsh-plugin-ci-tool-card-2026-12-13.png)
+
+*Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the DeepSeek Harness Web UI rendering the <code>bash</code> tool-result card — the command <code>node bin/dsh-plugin-ci.mjs check ../dsh-cite-verify --json</code> was really executed in this repository and the card shows its genuine output (the bundle-contract result ok=true with rows=1 and findings=[]); the checked target is the real <code>dsh-cite-verify</code> plugin checkout. The session was built as a host-validated v4 fixture from that real output, rendered under an isolated <code>DSH_HOME</code> and captured with Playwright; the command, selectors, assertions and sha256 are recorded in <code>capture.json</code> at the repository root. The older illustrative <code>docs/preview.svg</code> diagram remains available for external links.*
 
 Cross-version CI matrix and manifest gate for DeepSeek Harness plugins.
 

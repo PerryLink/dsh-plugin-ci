@@ -1,0 +1,26 @@
+[
+  {
+    "path": "docs/preview.svg",
+    "kind": "preview",
+    "alt": "dsh-plugin-ci check and matrix preview diagram (under docs/, not docs/assets/)",
+    "caption": "Illustrative mockup: generated artwork retained for external links; the README image is now the real tool-result-card screenshot.",
+    "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-plugin-ci-tool-card-2026-12-13.png",
+    "kind": "tool-result-card",
+    "alt": "dsh-plugin-ci real tool-result card: the bash tool-row expanded in the DeepSeek Harness Web UI, showing the genuine bundle-contract check output of node bin/dsh-plugin-ci.mjs check with ok=true, rows=1 and findings=[]",
+    "caption": "Real screenshot (2026-12-13, DSH dsh-v0.3.0-rc.1): the DeepSeek Harness Web UI rendering the bash tool-result card for node bin/dsh-plugin-ci.mjs check, really executed in this repository against the dsh-cite-verify plugin checkout. The session is a host-validated v4 fixture built from that real output, rendered under an isolated DSH_HOME and captured with Playwright — not a mockup.",
+    "real": true,
+    "illustrative": false,
+    "dsh_version": "dsh-v0.3.0-rc.1",
+    "captured_at": "2026-12-13T14:53:48.641Z",
+    "viewport": "1440x900",
+    "session_id": "toolview-dsh-plugin-ci-20261213",
+    "session_fixture": "built under an isolated DSH_HOME (mktemp -d /tmp/cli-card-home-XXXX) and not committed; the screenshot, this record and the inline spec are the committed evidence",
+    "generation_command": "DSH_HOME=<isolated> node --import tsx/esm apps/cli/src/bin.ts web --no-open --port 3197  # then node capture-bash.mjs <token-url-file> <session-id> bash <out.png> <facts.json>",
+    "input_construction": "The session is a replay fixture: the bash tool call's arguments are the real command `node bin/dsh-plugin-ci.mjs check ../dsh-cite-verify --json` run from the repository root, and the tool/result text is the genuine stdout/stderr/exit-code of that real local run, shaped exactly like the host renderResult() (stdout, marked [stderr] section, [exit code: N] only on failure). the checked target is the real dsh-cite-verify plugin checkout. No output line was invented.",
+    "image_sha256": "358039fa0f98613d35397214759fed77f93ed3a24e947e61470209a15179c832",
+    "image_bytes": 89794
+  }
+]

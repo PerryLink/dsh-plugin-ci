@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-13
+
+### Changed
+
+- Docs: the README image is now a **real tool-result-card screenshot** (`docs/assets/dsh-plugin-ci-tool-card-2026-12-13.png`), captured from the DeepSeek Harness Web UI after really running `node bin/dsh-plugin-ci.mjs check ../dsh-cite-verify --json` in this repository against the `dsh-cite-verify` plugin checkout. The session is a host-validated v4 fixture built from the genuine command output, rendered under an isolated `DSH_HOME` and captured with Playwright; `capture.json` and `screenshots.json` record the command, selectors, assertions and sha256. The generated hero artwork remains available for old links.
+
 ### Fixed
 
 - Docs: the Install section still showed `npx dsh-plugin-ci ...`, but the package is not on npm yet (the Status line says publication is pending), so that command could not resolve. The quickstart and the preview asset now use `npx github:PerryLink/dsh-plugin-ci ...`, matching the Status line and the GitHub Action. No code change.
