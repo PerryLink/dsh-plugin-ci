@@ -22,8 +22,8 @@ version can fail to load on the next. This tool answers two questions in CI:
 ## Install
 
 ```sh
-npx dsh-plugin-ci check .
-npx dsh-plugin-ci matrix . --versions 0.2.2-rc.5,0.2.3-alpha.2
+npx github:PerryLink/dsh-plugin-ci check .
+npx github:PerryLink/dsh-plugin-ci matrix . --versions 0.2.2-rc.5,0.2.3-alpha.2
 ```
 
 In GitHub Actions:

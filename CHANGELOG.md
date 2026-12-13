@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- Docs: the Install section still showed `npx dsh-plugin-ci ...`, but the package is not on npm yet (the Status line says publication is pending), so that command could not resolve. The quickstart and the preview asset now use `npx github:PerryLink/dsh-plugin-ci ...`, matching the Status line and the GitHub Action. No code change.
+
 ## [0.1.5] - 2026-12-13
 
 ### Fixed
