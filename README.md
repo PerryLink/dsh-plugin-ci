@@ -1,6 +1,6 @@
 # dsh-plugin-ci
 
-Last verified on DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Last verified on DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [![CI](https://github.com/PerryLink/dsh-plugin-ci/actions/workflows/ci.yml/badge.svg)](https://github.com/PerryLink/dsh-plugin-ci/actions/workflows/ci.yml)
 [![DSH compatibility](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/PerryLink/dsh-plugin-ci/main/compatibility/badge.json)](compatibility/README.md)
@@ -81,7 +81,7 @@ MIT
 
 ## Compatibility
 
-- DeepSeek Harness: `dsh-v0.3.0-rc.1` (verified 2026-12-13)
+- DeepSeek Harness: `dsh-v0.3.0-rc.4` (verified 2026-12-18)
 - Node and runtime requirements: see `package.json#engines`
 
 
