@@ -21,6 +21,10 @@ version can fail to load on the next. This tool answers two questions in CI:
    `engines.dsh`, README, LICENSE)?
 2. Does it still install and compose on the DSH versions you claim to support?
 
+<!-- automd:npm-downloads -->
+> npm total downloads: **753** (2026-12-19 to 2026-12-21, [official API](https://api.npmjs.org/downloads/point/2026-12-19:2026-12-21/dsh-plugin-ci); raw npm count incl. CI/mirrors/bots)
+<!-- /automd:npm-downloads -->
+
 ## Install
 
 ```sh
