@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-24
+
+### Changed
+
+- feat(manifest): warn on @deepseek-ai/dsh-agent-tool-presentation removed in DSH 0.4.0
+
 ## [0.1.10] - 2026-12-23
 
 - Maintenance release: sync the latest repository state, metadata and documentation.
