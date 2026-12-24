@@ -71,3 +71,14 @@ test('checkPlugin warns on install scripts and override rows', async () => {
   assert.ok(result.findings.some((finding) => finding.code === 'install-script'))
   assert.ok(result.findings.some((finding) => finding.code === 'patch-override'))
 })
+
+test('checkPlugin warns when referencing packages removed in DSH 0.4.0', async () => {
+  const dir = await fixture({
+    extra: {
+      peerDependencies: { '@deepseek-ai/dsh-agent-tool-presentation': '>=0.2.2-0 <0.4.0-0' },
+    },
+  })
+  const result = checkPlugin(dir)
+  assert.equal(result.ok, true)
+  assert.ok(result.findings.some((finding) => finding.code === 'removed-040-package'))
+})
