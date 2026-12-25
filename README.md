@@ -81,7 +81,7 @@ matrix runs nightly or on release.
 
 ## License
 
-MIT
+Apache-2.0
 
 ## Compatibility
 
