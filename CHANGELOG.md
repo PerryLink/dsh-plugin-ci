@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-26
+
+- feat(manifest): report engines.dsh ranges that do not cover DSH 0.4.0-alpha.1
+
 ## [0.2.1] - 2026-12-24
 
 - Compatibility: align with DeepSeek Harness 0.4.0-alpha.1 (`dsh-v0.4.0-alpha.1`); refresh devDependencies/toolchain pins, append-only peer/engines clauses, and the five-language README verification stamps.

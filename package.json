@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-ci",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Cross-version CI matrix and manifest gate for DeepSeek Harness plugins.",
   "type": "module",
   "main": "./index.js",
