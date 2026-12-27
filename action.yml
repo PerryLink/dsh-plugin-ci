@@ -8,7 +8,7 @@ inputs:
   versions:
     description: Comma-separated DSH versions to test.
     required: false
-    default: 0.2.2-rc.5,0.2.3-alpha.3
+    default: 0.3.0-rc.5,0.4.0-rc.1
   node-version:
     description: Node.js version.
     required: false

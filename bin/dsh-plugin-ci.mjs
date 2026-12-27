@@ -56,7 +56,7 @@ async function main() {
     process.exit(result.ok ? 0 : 1)
   }
   if (command === 'matrix') {
-    if (options.versions.length === 0) throw new Error('matrix needs --versions, e.g. --versions 0.2.2-rc.5,0.2.3-alpha.2')
+    if (options.versions.length === 0) throw new Error('matrix needs --versions, e.g. --versions 0.3.0-rc.5,0.4.0-rc.1')
     const result = await runMatrix({ dir, versions: options.versions, keep: options.keep })
     if (options.json) console.log(JSON.stringify(result, null, 2))
     else {

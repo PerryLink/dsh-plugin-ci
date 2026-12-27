@@ -17,7 +17,8 @@
     "index.js",
     "action.yml",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "README-en.md"
   ],
   "engines": {
     "node": ">=24.9.0 <25",
@@ -32,7 +33,8 @@
     "dsh-plugin",
     "deepseek-harness",
     "ci",
-    "compatibility"
+    "compatibility",
+    "perrylink"
   ],
   "license": "Apache-2.0",
   "repository": {
